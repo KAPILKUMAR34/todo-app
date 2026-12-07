@@ -1,0 +1,647 @@
+
+/* =========================================
+   TASKFLOW - PREMIUM COLOR THEME
+========================================= */
+
+:root {
+  --accent: #a855f7;
+  --accent-bg: #2e1065;
+  --accent-border: #d8b4fe;
+
+  --text-h: #ffffff;
+  --text: #cbd5e1;
+
+  --border: rgba(168, 85, 247, 0.3);
+  --social-bg: #1e1b4b;
+
+  --purple: #a855f7;
+  --pink: #ec4899;
+  --red: #f43f5e;
+  --blue: #3b82f6;
+  --cyan: #22d3ee;
+
+  --shadow: 0 0 25px rgba(168, 85, 247, 0.35);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--text-h);
+  font-family: "Inter", "Segoe UI", sans-serif;
+
+  background:
+    radial-gradient(
+      circle at 10% 10%,
+      rgba(168, 85, 247, 0.25),
+      transparent 35%
+    ),
+    radial-gradient(
+      circle at 90% 80%,
+      rgba(6, 182, 212, 0.18),
+      transparent 35%
+    ),
+    linear-gradient(
+      135deg,
+      #080b1c,
+      #15102e,
+      #071b2b
+    );
+}
+
+/* =========================================
+   TASKFLOW LOGO
+========================================= */
+
+.taskflow-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+
+  font-size: 36px;
+  font-weight: 900;
+  letter-spacing: -1.8px;
+
+  cursor: pointer;
+  user-select: none;
+
+  animation: logoEntrance 1s ease both;
+  transition: 0.35s ease;
+}
+
+/* TASK - RED PINK PURPLE */
+
+.taskflow-logo .task {
+  background: linear-gradient(
+    120deg,
+    #a855f7,
+    #ec4899,
+    #f43f5e,
+    #fb7185,
+    #a855f7
+  );
+
+  background-size: 300% auto;
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  animation: taskGradient 4s linear infinite;
+}
+
+/* FLOW - BLUE CYAN */
+
+.taskflow-logo .flow {
+  background: linear-gradient(
+    120deg,
+    #22d3ee,
+    #3b82f6,
+    #818cf8,
+    #06b6d4,
+    #22d3ee
+  );
+
+  background-size: 300% auto;
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  animation: flowGradient 4s linear infinite;
+}
+
+.taskflow-logo:hover {
+  transform: scale(1.07);
+  filter: drop-shadow(0 0 14px rgba(168, 85, 247, 0.6));
+}
+
+/* =========================================
+   COUNTER BUTTON
+========================================= */
+
+.counter {
+  padding: 13px 27px;
+  border-radius: 12px;
+
+  border: 1px solid #c084fc;
+  color: white;
+
+  font-size: 16px;
+  font-weight: 700;
+
+  background: linear-gradient(
+    120deg,
+    #7c3aed,
+    #db2777,
+    #0891b2
+  );
+
+  background-size: 200% 200%;
+  cursor: pointer;
+
+  transition: 0.4s ease;
+
+  box-shadow: 0 5px 25px rgba(168, 85, 247, 0.35);
+
+  animation: gradientMove 5s ease infinite;
+
+  margin-bottom: 24px;
+}
+
+.counter:hover {
+  transform: translateY(-5px) scale(1.04);
+  box-shadow: 0 0 30px rgba(217, 70, 239, 0.6);
+}
+
+.counter:active {
+  transform: scale(0.96);
+}
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.hero {
+  position: relative;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 35px;
+
+  animation: fadeUp 0.9s ease;
+}
+
+.hero .base {
+  width: 190px;
+
+  filter: drop-shadow(
+    0 0 25px rgba(168, 85, 247, 0.6)
+  );
+}
+
+.hero .framework,
+.hero .vite {
+  position: absolute;
+}
+
+.hero .framework {
+  top: 34px;
+  height: 28px;
+
+  transform:
+    perspective(2000px)
+    rotateZ(300deg)
+    rotateX(44deg)
+    rotateY(39deg)
+    scale(1.4);
+}
+
+.hero .vite {
+  top: 107px;
+  height: 26px;
+
+  transform:
+    perspective(2000px)
+    rotateZ(300deg)
+    rotateX(40deg)
+    rotateY(39deg)
+    scale(0.8);
+}
+
+/* =========================================
+   CENTER SECTION
+========================================= */
+
+#center {
+  display: flex;
+  flex-direction: column;
+
+  gap: 25px;
+
+  justify-content: center;
+  align-items: center;
+
+  flex-grow: 1;
+
+  padding: 45px 25px;
+  text-align: center;
+
+  animation: fadeUp 0.8s ease;
+}
+
+/* =========================================
+   NEXT STEPS SECTION
+========================================= */
+
+#next-steps {
+  display: flex;
+
+  margin: 25px;
+  overflow: hidden;
+
+  border: 1px solid rgba(168, 85, 247, 0.35);
+  border-radius: 22px;
+
+  background: linear-gradient(
+    135deg,
+    rgba(30, 27, 75, 0.95),
+    rgba(15, 23, 42, 0.95)
+  );
+
+  box-shadow: 0 15px 50px rgba(0, 0, 0, 0.35);
+
+  backdrop-filter: blur(15px);
+}
+
+#next-steps > div {
+  flex: 1 1 0;
+
+  padding: 38px;
+
+  transition: all 0.4s ease;
+}
+
+#next-steps > div:hover {
+  background: linear-gradient(
+    135deg,
+    rgba(126, 34, 206, 0.25),
+    rgba(8, 145, 178, 0.15)
+  );
+
+  transform: translateY(-3px);
+}
+
+#next-steps .icon {
+  width: 32px;
+  height: 32px;
+
+  margin-bottom: 18px;
+
+  color: #c084fc;
+
+  filter: drop-shadow(0 0 8px #a855f7);
+}
+
+#next-steps h2 {
+  font-size: 23px;
+  font-weight: 800;
+
+  color: #f0abfc;
+  letter-spacing: 0.3px;
+}
+
+#next-steps p {
+  color: #cbd5e1;
+  line-height: 1.8;
+}
+
+/* =========================================
+   DOCUMENTATION
+========================================= */
+
+#docs {
+  border-right: 1px solid rgba(168, 85, 247, 0.25);
+}
+
+/* =========================================
+   LINKS
+========================================= */
+
+#next-steps ul {
+  list-style: none;
+
+  padding: 0;
+
+  display: flex;
+  gap: 12px;
+
+  flex-wrap: wrap;
+
+  margin: 30px 0 0;
+}
+
+#next-steps ul .logo {
+  height: 18px;
+}
+
+#next-steps ul a {
+  display: flex;
+  align-items: center;
+
+  gap: 9px;
+
+  padding: 12px 17px;
+
+  border-radius: 11px;
+
+  border: 1px solid rgba(168, 85, 247, 0.4);
+
+  background: linear-gradient(
+    135deg,
+    #312e81,
+    #4c1d95
+  );
+
+  color: #f5d0fe;
+
+  font-size: 14px;
+  font-weight: 700;
+
+  text-decoration: none;
+
+  transition: all 0.3s ease;
+}
+
+#next-steps ul a:hover {
+  color: white;
+
+  background: linear-gradient(
+    120deg,
+    #9333ea,
+    #db2777,
+    #0891b2
+  );
+
+  transform: translateY(-4px);
+
+  box-shadow: 0 0 22px rgba(192, 132, 252, 0.45);
+}
+
+#next-steps ul a .button-icon {
+  width: 18px;
+  height: 18px;
+}
+
+/* =========================================
+   SPACER
+========================================= */
+
+#spacer {
+  height: 75px;
+
+  border-top: 1px solid rgba(168, 85, 247, 0.25);
+}
+
+/* =========================================
+   TICKS
+========================================= */
+
+.ticks {
+  position: relative;
+  width: 100%;
+}
+
+.ticks::before,
+.ticks::after {
+  content: "";
+
+  position: absolute;
+  top: -4.5px;
+
+  border: 5px solid transparent;
+}
+
+.ticks::before {
+  left: 0;
+  border-left-color: #a855f7;
+}
+
+.ticks::after {
+  right: 0;
+  border-right-color: #06b6d4;
+}
+
+/* =========================================
+   ANIMATIONS
+========================================= */
+
+@keyframes taskGradient {
+  0% {
+    background-position: 0% center;
+  }
+
+  100% {
+    background-position: 300% center;
+  }
+}
+
+@keyframes flowGradient {
+  0% {
+    background-position: 300% center;
+  }
+
+  100% {
+    background-position: 0% center;
+  }
+}
+
+@keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes logoEntrance {
+  from {
+    opacity: 0;
+    transform: translateY(-15px) scale(0.9);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 1024px) {
+  #center {
+    padding: 32px 20px;
+    gap: 18px;
+  }
+
+  #next-steps {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  #next-steps > div {
+    padding: 28px 22px;
+  }
+
+  #docs {
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+  }
+
+  #next-steps ul {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 600px) {
+  .taskflow-logo {
+    font-size: 29px;
+    gap: 5px;
+  }
+
+  .hero .base {
+    width: 145px;
+  }
+
+  #center {
+    padding: 25px 15px;
+  }
+
+  #next-steps {
+    margin: 12px;
+    border-radius: 15px;
+  }
+
+  #next-steps > div {
+    padding: 24px 16px;
+  }
+
+  #next-steps h2 {
+    font-size: 20px;
+  }
+
+  #next-steps ul {
+    flex-direction: column;
+  }
+
+  #next-steps ul a {
+    justify-content: center;
+  }
+
+  .counter {
+    font-size: 14px;
+    padding: 10px 20px;
+  }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* TASKFLOW ANIMATED BRAND */
+
+.brand-content {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.taskflow-logo {
+  display: flex;
+  gap: 5px;
+  margin: 0;
+  font-size: 32px;
+  font-weight: 900;
+  letter-spacing: -1.5px;
+  cursor: pointer;
+  animation: logoEntrance 0.8s ease both;
+  transition: 0.3s ease;
+}
+
+.taskflow-logo .task {
+  background: linear-gradient(
+    120deg,
+    #ff416c,
+    #f72585,
+    #a855f7,
+    #ff416c
+  );
+  background-size: 300% auto;
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: taskGradient 4s linear infinite;
+}
+
+.taskflow-logo .flow {
+  background: linear-gradient(
+    120deg,
+    #00e5ff,
+    #3b82f6,
+    #818cf8,
+    #00e5ff
+  );
+  background-size: 300% auto;
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: flowGradient 4s linear infinite;
+}
+
+.taskflow-logo:hover {
+  transform: scale(1.06);
+  filter: drop-shadow(0 0 12px rgba(168, 85, 247, 0.6));
+}
+
+.brand-subtitle {
+  color: #a5b4fc;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+@keyframes taskGradient {
+  to {
+    background-position: 300% center;
+  }
+}
+
+@keyframes flowGradient {
+  to {
+    background-position: -300% center;
+  }
+}
+
+@keyframes logoEntrance {
+  from {
+    opacity: 0;
+    transform: translateY(-12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
